@@ -11,6 +11,13 @@ This project is a fork of Geocitizen, originally developed by @Peterlanush. Sinc
 - Infrastructure: Docker, Jenkins, Virtual Machines
 - Configuration Management: Ansible
 
+## OS
+This project was deployed using Ubuntu. Therefore, it is necessary to use the following commands to update the system before starting the deployment:
+
+* sudo apt-get update -y
+* sudo apt-get upgrade -y
+
+
 ## What’s Inside?
 - **Team Members**: List of contributors and their roles.  
 - **Issues and Fixes**: Overview of the problems identified and how they were solved.  
