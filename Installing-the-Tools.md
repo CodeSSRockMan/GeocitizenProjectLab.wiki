@@ -21,6 +21,8 @@
 sudo apt install -y git maven default-jre default-jdk nodejs npm
 sudo apt update && sudo apt install python3 python3-distutils -y
 ```
+These commands install essential development tools, including Git, Maven, Java (JRE and JDK), Node.js, npm, Python 3, and related utilities. These tools set up the environment for both backend and frontend development. The process involves updating the package list and ensuring all necessary software is installed and ready for use. This prepares the system for building and managing projects efficiently.
+
 ## Verify the installed versions:
 ```
 python --version
