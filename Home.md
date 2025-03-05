@@ -4,6 +4,13 @@
 
 This project is a fork of Geocitizen, originally developed by @Peterlanush. Since the original repository contains legacy files, it requires thorough analysis and a meticulous deployment process.
 
+## Project Stack
+- Backend: Java (Spring Boot)
+- Frontend: Vue.js
+- Database: PostgreSQL
+- Infrastructure: Docker, Jenkins, Virtual Machines
+- Configuration Management: Ansible
+
 ## What’s Inside?
 - **Team Members**: List of contributors and their roles.  
 - **Issues and Fixes**: Overview of the problems identified and how they were solved.  
