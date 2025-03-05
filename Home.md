@@ -2,9 +2,7 @@
 
 # Repository Structure
 
-This project is a fork of Geocitizen, project made by: @Peterlanush. The original repository includes legacy files, so it requires careful analysis and a much more meticulous deployment process.
-
-This wiki documents the work done by the team members, focusing on issue resolution, project deployment, and Jira integration.
+This project is a fork of Geocitizen, originally developed by @Peterlanush. Since the original repository contains legacy files, it requires thorough analysis and a meticulous deployment process.
 
 ## What’s Inside?
 - **Team Members**: List of contributors and their roles.  
