@@ -100,3 +100,92 @@ curl http://localhost:8080
 3. **Tomcat 9 installation** – Fixed by manually downloading and configuring Tomcat.  
 
 These fixes ensured the successful deployment of the backend on **WSL Ubuntu 24.04**.
+
+
+### **Frontend Deployment Issues and Fixes**
+
+During the frontend setup for **GeocitizenProjectLab**, the following issues were encountered and resolved:
+
+---
+
+### **1. Python Not Found During `npm install`**  
+**Issue:**  
+While running `npm install`, the following error appeared:  
+
+```bash
+npm ERR! gyp verb check python checking for Python executable "python2" in the PATH
+npm ERR! gyp verb `which` failed Error: not found: python2
+npm ERR! gyp ERR! stack Error: Can't find Python executable "python", you can set the PYTHON env variable.
+```
+
+**Cause:**  
+- `node-gyp`, required for some npm packages, relies on Python but could not find `python2` or `python`.  
+- Ubuntu 24.04 does not include `python2` by default.  
+
+**Fix:**  
+Installed Python and set the `PYTHON` environment variable:  
+
+```bash
+sudo apt install python-is-python3 -y
+export PYTHON=$(which python)
+```
+
+To make the change permanent, added this line to `~/.bashrc`:  
+
+```bash
+echo 'export PYTHON=$(which python)' >> ~/.bashrc
+source ~/.bashrc
+```
+
+Re-ran `npm install`, which completed successfully.
+
+---
+
+### **2. Dependency Conflicts During `npm install`**  
+**Issue:**  
+Running `npm install` resulted in dependency resolution errors.  
+
+**Cause:**  
+Older dependencies in `package.json` caused conflicts with newer versions of npm.  
+
+**Fix:**  
+Used `--legacy-peer-deps` to bypass strict dependency resolution:  
+
+```bash
+npm install --legacy-peer-deps
+```
+
+This allowed npm to install dependencies without enforcing strict version compatibility.
+
+---
+
+### **3. Missing `install.sh` in `build/git-hooks`**  
+**Issue:**  
+`npm install` failed due to a missing script:  
+
+```bash
+npm ERR! command sh -c sh build/git-hooks/install.sh
+npm ERR! sh: 0: cannot open build/git-hooks/install.sh: No such file
+```
+
+**Cause:**  
+- The project includes a Git hook script that was missing from the repository.  
+- Some packages attempt to execute this script, but it does not exist.  
+
+**Fix:**  
+1. **Temporarily skip Git hooks** during installation:  
+
+   ```bash
+   export SKIP_GIT_HOOKS=1
+   npm install --legacy-peer-deps
+   ```
+
+Re-ran `npm install`, which completed without errors.
+
+---
+
+### **Summary of Fixes**
+1. **Python not found** – Fixed by installing `python-is-python3` and setting `PYTHON` environment variable.  
+2. **Dependency conflicts** – Fixed by using `npm install --legacy-peer-deps`.    
+
+These fixes ensured the frontend dependencies were installed successfully on **WSL Ubuntu 24.04**.
