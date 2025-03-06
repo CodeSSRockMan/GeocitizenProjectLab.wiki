@@ -110,11 +110,11 @@ Once Tomcat is running, access the backend at:
 ---
 
 ### **Summary**  
-✔ **Clone the repository** from [[CodeSSRockMan/GeocitizenProjectLab](https://github.com/CodeSSRockMan/GeocitizenProjectLab)](https://github.com/CodeSSRockMan/GeocitizenProjectLab).  
-✔ **Install Maven** for dependency management.  
-✔ **Set up PostgreSQL** and create the required database and user.  
-✔ **Install Tomcat 9 (version 9.0.100)** and configure execution permissions.  
-✔ **Build the backend** using Maven and deploy it to Tomcat.  
-✔ **Restart Tomcat and verify deployment** at `http://localhost:8080/citizen/`.  
+**Clone the repository** from [[CodeSSRockMan/GeocitizenProjectLab](https://github.com/CodeSSRockMan/GeocitizenProjectLab)](https://github.com/CodeSSRockMan/GeocitizenProjectLab).  
+**Install Maven** for dependency management.  
+**Set up PostgreSQL** and create the required database and user.  
+**Install Tomcat 9 (version 9.0.100)** and configure execution permissions.  
+**Build the backend** using Maven and deploy it to Tomcat.  
+**Restart Tomcat and verify deployment** at `http://localhost:8080/citizen/`.  
 
 This ensures the backend is running successfully on **WSL Ubuntu 24.04**!
