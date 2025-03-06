@@ -18,13 +18,13 @@ sudo apt-get update -y
 sudo apt-get upgrade -y
 ```
 
-## What’s Inside?
-- **Team Members**: List of contributors and their roles.  
+## What’s Inside the Wiki?
 - **Issues and Fixes**: Overview of the problems identified and how they were solved.  
 - **Deployment Process**: Steps taken to ensure a successful deployment.  
 - **Jira Integration**: How Jira was used to track issues and manage progress.
 
-## Key Functionalities of the Application
+
+## Key Functionalities of the Geocitizen application
 - **User Management** – Users can register, log in, and interact with the platform. Authentication is done with JWT tokens.
 - **Report Submission** – Users can create location-based reports on issues in their communities.
 - **Interactive Map** – Reports are displayed on a map, using an external mapping API.
