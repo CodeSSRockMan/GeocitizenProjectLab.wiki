@@ -4,7 +4,7 @@ To deploy the **GeocitizenProjectLab** backend on **WSL Ubuntu 24.04**, follow t
 
 ---
 
-### **1️⃣ Clone the Project Repository**  
+### **1 Clone the Project Repository**  
 First, install Git and clone the project repository:  
 
 ```bash
@@ -17,7 +17,7 @@ cd GeocitizenProjectLab
 
 ---
 
-### **2️⃣ Install Maven**  
+### **2 Install Maven**  
 Maven is required to build the project and manage dependencies:  
 
 ```bash
@@ -32,7 +32,7 @@ mvn -version
 
 ---
 
-### **3️⃣ Set Up PostgreSQL**  
+### **3 Set Up PostgreSQL**  
 PostgreSQL is used as the database for this project. Install and configure it:  
 
 ```bash
@@ -57,7 +57,7 @@ GRANT ALL PRIVILEGES ON DATABASE geocitizen_db TO geocitizen_user;
 
 ---
 
-### **4️⃣ Install and Configure Tomcat 9 (Version 9.0.100)**  
+### **5 Install and Configure Tomcat 9 (Version 9.0.100)**  
 Tomcat 9 is needed to deploy the backend application. Download and install **version 9.0.100**:  
 
 ```bash
@@ -80,7 +80,7 @@ Start Tomcat:
 
 ---
 
-### **5️⃣ Build and Deploy the Backend**  
+### **5 Build and Deploy the Backend**  
 Navigate to the project folder and build the backend:  
 
 ```bash
@@ -102,14 +102,14 @@ Restart Tomcat to deploy the application:
 
 ---
 
-### **6️⃣ Verify Deployment**  
+### **6 Verify Deployment**  
 Once Tomcat is running, access the backend at:  
 
 🌐 **http://localhost:8080/citizen/**  
 
 ---
 
-### **🔍 Summary**  
+### **Summary**  
 ✔ **Clone the repository** from [[CodeSSRockMan/GeocitizenProjectLab](https://github.com/CodeSSRockMan/GeocitizenProjectLab)](https://github.com/CodeSSRockMan/GeocitizenProjectLab).  
 ✔ **Install Maven** for dependency management.  
 ✔ **Set up PostgreSQL** and create the required database and user.  
@@ -117,4 +117,4 @@ Once Tomcat is running, access the backend at:
 ✔ **Build the backend** using Maven and deploy it to Tomcat.  
 ✔ **Restart Tomcat and verify deployment** at `http://localhost:8080/citizen/`.  
 
-This ensures the backend is running successfully on **WSL Ubuntu 24.04**! 🚀
+This ensures the backend is running successfully on **WSL Ubuntu 24.04**!
